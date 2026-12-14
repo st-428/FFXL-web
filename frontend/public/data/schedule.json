@@ -1,0 +1,318 @@
+[
+  {
+    "id": "w1-g1",
+    "week": 1,
+    "kickoff": "2026-11-21T10:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "wolves",
+    "away_id": "falcons",
+    "division": "A",
+    "score": {
+      "home": 26,
+      "away": 18
+    }
+  },
+  {
+    "id": "w1-g2",
+    "week": 1,
+    "kickoff": "2026-11-21T12:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "titans",
+    "away_id": "storm",
+    "division": "A",
+    "score": {
+      "home": 12,
+      "away": 20
+    }
+  },
+  {
+    "id": "w1-g3",
+    "week": 1,
+    "kickoff": "2026-11-21T14:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "sharks",
+    "away_id": "bears",
+    "division": "B",
+    "score": {
+      "home": 34,
+      "away": 20
+    }
+  },
+  {
+    "id": "w1-g4",
+    "week": 1,
+    "kickoff": "2026-11-21T16:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "vortex",
+    "away_id": "fire",
+    "division": "B",
+    "score": {
+      "home": 14,
+      "away": 14
+    }
+  },
+  {
+    "id": "w2-g1",
+    "week": 2,
+    "kickoff": "2026-11-28T10:00:00+08:00",
+    "venue": "大佳河濱運動公園",
+    "home_id": "wolves",
+    "away_id": "titans",
+    "division": "A",
+    "score": {
+      "home": 32,
+      "away": 12
+    }
+  },
+  {
+    "id": "w2-g2",
+    "week": 2,
+    "kickoff": "2026-11-28T12:00:00+08:00",
+    "venue": "大佳河濱運動公園",
+    "home_id": "falcons",
+    "away_id": "storm",
+    "division": "A",
+    "score": {
+      "home": 24,
+      "away": 21
+    }
+  },
+  {
+    "id": "w2-g3",
+    "week": 2,
+    "kickoff": "2026-11-28T14:00:00+08:00",
+    "venue": "大佳河濱運動公園",
+    "home_id": "sharks",
+    "away_id": "vortex",
+    "division": "B",
+    "score": {
+      "home": 28,
+      "away": 6
+    }
+  },
+  {
+    "id": "w2-g4",
+    "week": 2,
+    "kickoff": "2026-11-28T16:00:00+08:00",
+    "venue": "大佳河濱運動公園",
+    "home_id": "bears",
+    "away_id": "fire",
+    "division": "B",
+    "score": {
+      "home": 20,
+      "away": 13
+    }
+  },
+  {
+    "id": "w3-g1",
+    "week": 3,
+    "kickoff": "2026-12-05T10:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "wolves",
+    "away_id": "sharks",
+    "division": "cross",
+    "score": {
+      "home": 28,
+      "away": 21
+    }
+  },
+  {
+    "id": "w3-g2",
+    "week": 3,
+    "kickoff": "2026-12-05T12:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "falcons",
+    "away_id": "bears",
+    "division": "cross",
+    "score": {
+      "home": 18,
+      "away": 25
+    }
+  },
+  {
+    "id": "w3-g3",
+    "week": 3,
+    "kickoff": "2026-12-05T14:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "titans",
+    "away_id": "vortex",
+    "division": "cross",
+    "score": {
+      "home": 20,
+      "away": 13
+    }
+  },
+  {
+    "id": "w3-g4",
+    "week": 3,
+    "kickoff": "2026-12-05T16:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "storm",
+    "away_id": "fire",
+    "division": "cross",
+    "score": {
+      "home": 26,
+      "away": 19
+    }
+  },
+  {
+    "id": "w4-g1",
+    "week": 4,
+    "kickoff": "2027-01-09T10:00:00+08:00",
+    "venue": "大佳河濱運動公園",
+    "home_id": "wolves",
+    "away_id": "storm",
+    "division": "A",
+    "score": null
+  },
+  {
+    "id": "w4-g2",
+    "week": 4,
+    "kickoff": "2027-01-09T12:00:00+08:00",
+    "venue": "大佳河濱運動公園",
+    "home_id": "sharks",
+    "away_id": "fire",
+    "division": "B",
+    "score": null
+  },
+  {
+    "id": "w4-g3",
+    "week": 4,
+    "kickoff": "2027-01-09T14:00:00+08:00",
+    "venue": "大佳河濱運動公園",
+    "home_id": "falcons",
+    "away_id": "titans",
+    "division": "A",
+    "score": null
+  },
+  {
+    "id": "w4-g4",
+    "week": 4,
+    "kickoff": "2027-01-09T16:00:00+08:00",
+    "venue": "大佳河濱運動公園",
+    "home_id": "bears",
+    "away_id": "vortex",
+    "division": "B",
+    "score": null
+  },
+  {
+    "id": "w5-g1",
+    "week": 5,
+    "kickoff": "2027-01-16T10:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "wolves",
+    "away_id": "bears",
+    "division": "cross",
+    "score": null
+  },
+  {
+    "id": "w5-g2",
+    "week": 5,
+    "kickoff": "2027-01-16T12:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "falcons",
+    "away_id": "sharks",
+    "division": "cross",
+    "score": null
+  },
+  {
+    "id": "w5-g3",
+    "week": 5,
+    "kickoff": "2027-01-16T14:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "titans",
+    "away_id": "fire",
+    "division": "cross",
+    "score": null
+  },
+  {
+    "id": "w5-g4",
+    "week": 5,
+    "kickoff": "2027-01-16T16:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "storm",
+    "away_id": "vortex",
+    "division": "cross",
+    "score": null
+  },
+  {
+    "id": "w6-g1",
+    "week": 6,
+    "kickoff": "2027-01-23T10:00:00+08:00",
+    "venue": "大佳河濱運動公園",
+    "home_id": "wolves",
+    "away_id": "vortex",
+    "division": "cross",
+    "score": null
+  },
+  {
+    "id": "w6-g2",
+    "week": 6,
+    "kickoff": "2027-01-23T12:00:00+08:00",
+    "venue": "大佳河濱運動公園",
+    "home_id": "falcons",
+    "away_id": "fire",
+    "division": "cross",
+    "score": null
+  },
+  {
+    "id": "w6-g3",
+    "week": 6,
+    "kickoff": "2027-01-23T14:00:00+08:00",
+    "venue": "大佳河濱運動公園",
+    "home_id": "titans",
+    "away_id": "sharks",
+    "division": "cross",
+    "score": null
+  },
+  {
+    "id": "w6-g4",
+    "week": 6,
+    "kickoff": "2027-01-23T16:00:00+08:00",
+    "venue": "大佳河濱運動公園",
+    "home_id": "storm",
+    "away_id": "bears",
+    "division": "cross",
+    "score": null
+  },
+  {
+    "id": "w7-g1",
+    "week": 7,
+    "kickoff": "2027-01-30T10:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "wolves",
+    "away_id": "fire",
+    "division": "cross",
+    "score": null
+  },
+  {
+    "id": "w7-g2",
+    "week": 7,
+    "kickoff": "2027-01-30T12:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "falcons",
+    "away_id": "vortex",
+    "division": "cross",
+    "score": null
+  },
+  {
+    "id": "w7-g3",
+    "week": 7,
+    "kickoff": "2027-01-30T14:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "titans",
+    "away_id": "bears",
+    "division": "cross",
+    "score": null
+  },
+  {
+    "id": "w7-g4",
+    "week": 7,
+    "kickoff": "2027-01-30T16:00:00+08:00",
+    "venue": "迎風河濱運動公園",
+    "home_id": "storm",
+    "away_id": "sharks",
+    "division": "cross",
+    "score": null
+  }
+]

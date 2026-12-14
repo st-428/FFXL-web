@@ -1,0 +1,6 @@
+SHELL=/bin/sh
+PATH=/usr/local/bin:/usr/bin:/bin
+
+# Debian /etc/cron.d format; default container timezone is UTC.
+17 */2 * * * root /usr/bin/python3 /opt/ffxl/entrypoint.py cron-job sync >> /proc/1/fd/1 2>> /proc/1/fd/2
+47 */2 * * * root /usr/bin/python3 /opt/ffxl/entrypoint.py cron-job push-pending >> /proc/1/fd/1 2>> /proc/1/fd/2

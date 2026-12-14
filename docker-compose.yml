@@ -1,0 +1,32 @@
+services:
+  frontend:
+    build: ./frontend
+    init: true
+    ports:
+      - "127.0.0.1:5173:5173"
+    environment:
+      VITE_INSTAGRAM_URL: ${VITE_INSTAGRAM_URL:-}
+      VITE_YOUTUBE_URL: ${VITE_YOUTUBE_URL:-}
+    volumes:
+      - ./frontend:/app
+      - frontend_modules:/app/node_modules
+    command: sh -c "npm ci && npm run dev"
+
+  backend:
+    build: ./backend
+    profiles: [automation]
+    init: true
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      FFXL_ROOT: /workspace
+      FFXL_STATE_DIR: /state
+      GIT_TERMINAL_PROMPT: '0'
+    volumes:
+      - .:/workspace
+      - ig_state:/state
+
+volumes:
+  frontend_modules:
+  ig_state:

@@ -1,0 +1,42 @@
+{
+  "season": "2026–27 冬季聯賽",
+  "location": "臺北・河濱足球場",
+  "team_count": 8,
+  "tagline": "兩大分區，一座冠軍。",
+  "cross_division_wins": {
+    "A": 3,
+    "B": 1
+  },
+  "upcoming": [
+    {
+      "id": "w4-g1",
+      "week": 4,
+      "kickoff": "2027-01-09T10:00:00+08:00",
+      "venue": "大佳河濱運動公園",
+      "home_id": "wolves",
+      "away_id": "storm",
+      "division": "A",
+      "score": null
+    },
+    {
+      "id": "w4-g2",
+      "week": 4,
+      "kickoff": "2027-01-09T12:00:00+08:00",
+      "venue": "大佳河濱運動公園",
+      "home_id": "sharks",
+      "away_id": "fire",
+      "division": "B",
+      "score": null
+    },
+    {
+      "id": "w4-g3",
+      "week": 4,
+      "kickoff": "2027-01-09T14:00:00+08:00",
+      "venue": "大佳河濱運動公園",
+      "home_id": "falcons",
+      "away_id": "titans",
+      "division": "A",
+      "score": null
+    }
+  ]
+}

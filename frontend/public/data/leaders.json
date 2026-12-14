@@ -1,0 +1,1450 @@
+{
+  "TD": [
+    {
+      "player_id": "sharks-02",
+      "name": "林禹嘉",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/sharks-02.png",
+      "stats": {
+        "TD": 4,
+        "PTS": 26,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "sharks",
+      "division": "B"
+    },
+    {
+      "player_id": "storm-01",
+      "name": "王信宏",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/storm-01.png",
+      "stats": {
+        "TD": 4,
+        "PTS": 24,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "storm",
+      "division": "A"
+    },
+    {
+      "player_id": "bears-01",
+      "name": "劉奕廷",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/bears-01.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 20,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "bears",
+      "division": "B"
+    },
+    {
+      "player_id": "falcons-02",
+      "name": "吳承恩",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/falcons-02.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 20,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "falcons",
+      "division": "A"
+    },
+    {
+      "player_id": "vortex-02",
+      "name": "鄭家豪",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/vortex-02.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 19,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "vortex",
+      "division": "B"
+    },
+    {
+      "player_id": "wolves-01",
+      "name": "林冠宇",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/wolves-01.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 18,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "wolves",
+      "division": "A"
+    },
+    {
+      "player_id": "fire-01",
+      "name": "李昱翔",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/fire-01.png",
+      "stats": {
+        "TD": 2,
+        "PTS": 13,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "fire",
+      "division": "B"
+    },
+    {
+      "player_id": "storm-02",
+      "name": "蔡宗翰",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/storm-02.png",
+      "stats": {
+        "TD": 2,
+        "PTS": 13,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "storm",
+      "division": "A"
+    },
+    {
+      "player_id": "titans-01",
+      "name": "張祐維",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/titans-01.png",
+      "stats": {
+        "TD": 2,
+        "PTS": 14,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "titans",
+      "division": "A"
+    },
+    {
+      "player_id": "bears-02",
+      "name": "陳奕凱",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/bears-02.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 6,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "bears",
+      "division": "B"
+    },
+    {
+      "player_id": "bears-03",
+      "name": "賴品睿",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/bears-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 7,
+        "SACK": 3,
+        "INT": 2
+      },
+      "team_id": "bears",
+      "division": "B"
+    },
+    {
+      "player_id": "falcons-03",
+      "name": "郭亦辰",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/falcons-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 6,
+        "SACK": 4,
+        "INT": 0
+      },
+      "team_id": "falcons",
+      "division": "A"
+    },
+    {
+      "player_id": "fire-03",
+      "name": "邱冠霖",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/fire-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 6,
+        "SACK": 0,
+        "INT": 3
+      },
+      "team_id": "fire",
+      "division": "B"
+    },
+    {
+      "player_id": "sharks-01",
+      "name": "黃柏勳",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/sharks-01.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 7,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "sharks",
+      "division": "B"
+    },
+    {
+      "player_id": "storm-03",
+      "name": "羅宇凡",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/storm-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 8,
+        "SACK": 1,
+        "INT": 1
+      },
+      "team_id": "storm",
+      "division": "A"
+    },
+    {
+      "player_id": "wolves-02",
+      "name": "陳柏翰",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/wolves-02.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 7,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "wolves",
+      "division": "A"
+    },
+    {
+      "player_id": "falcons-01",
+      "name": "周子翔",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/falcons-01.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 1,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "falcons",
+      "division": "A"
+    },
+    {
+      "player_id": "fire-02",
+      "name": "許博鈞",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/fire-02.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 2,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "fire",
+      "division": "B"
+    },
+    {
+      "player_id": "sharks-03",
+      "name": "蘇冠廷",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/sharks-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 0,
+        "SACK": 2,
+        "INT": 4
+      },
+      "team_id": "sharks",
+      "division": "B"
+    },
+    {
+      "player_id": "titans-02",
+      "name": "謝庭安",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/titans-02.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 0,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "titans",
+      "division": "A"
+    },
+    {
+      "player_id": "titans-03",
+      "name": "高士傑",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/titans-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 1,
+        "SACK": 0,
+        "INT": 3
+      },
+      "team_id": "titans",
+      "division": "A"
+    },
+    {
+      "player_id": "vortex-01",
+      "name": "楊智淵",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/vortex-01.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 0,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "vortex",
+      "division": "B"
+    },
+    {
+      "player_id": "vortex-03",
+      "name": "洪聖傑",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/vortex-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 2,
+        "SACK": 4,
+        "INT": 0
+      },
+      "team_id": "vortex",
+      "division": "B"
+    },
+    {
+      "player_id": "wolves-03",
+      "name": "許睿恩",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/wolves-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 2,
+        "SACK": 3,
+        "INT": 2
+      },
+      "team_id": "wolves",
+      "division": "A"
+    }
+  ],
+  "PTS": [
+    {
+      "player_id": "sharks-02",
+      "name": "林禹嘉",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/sharks-02.png",
+      "stats": {
+        "TD": 4,
+        "PTS": 26,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "sharks",
+      "division": "B"
+    },
+    {
+      "player_id": "storm-01",
+      "name": "王信宏",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/storm-01.png",
+      "stats": {
+        "TD": 4,
+        "PTS": 24,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "storm",
+      "division": "A"
+    },
+    {
+      "player_id": "bears-01",
+      "name": "劉奕廷",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/bears-01.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 20,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "bears",
+      "division": "B"
+    },
+    {
+      "player_id": "falcons-02",
+      "name": "吳承恩",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/falcons-02.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 20,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "falcons",
+      "division": "A"
+    },
+    {
+      "player_id": "vortex-02",
+      "name": "鄭家豪",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/vortex-02.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 19,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "vortex",
+      "division": "B"
+    },
+    {
+      "player_id": "wolves-01",
+      "name": "林冠宇",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/wolves-01.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 18,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "wolves",
+      "division": "A"
+    },
+    {
+      "player_id": "titans-01",
+      "name": "張祐維",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/titans-01.png",
+      "stats": {
+        "TD": 2,
+        "PTS": 14,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "titans",
+      "division": "A"
+    },
+    {
+      "player_id": "fire-01",
+      "name": "李昱翔",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/fire-01.png",
+      "stats": {
+        "TD": 2,
+        "PTS": 13,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "fire",
+      "division": "B"
+    },
+    {
+      "player_id": "storm-02",
+      "name": "蔡宗翰",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/storm-02.png",
+      "stats": {
+        "TD": 2,
+        "PTS": 13,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "storm",
+      "division": "A"
+    },
+    {
+      "player_id": "storm-03",
+      "name": "羅宇凡",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/storm-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 8,
+        "SACK": 1,
+        "INT": 1
+      },
+      "team_id": "storm",
+      "division": "A"
+    },
+    {
+      "player_id": "bears-03",
+      "name": "賴品睿",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/bears-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 7,
+        "SACK": 3,
+        "INT": 2
+      },
+      "team_id": "bears",
+      "division": "B"
+    },
+    {
+      "player_id": "sharks-01",
+      "name": "黃柏勳",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/sharks-01.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 7,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "sharks",
+      "division": "B"
+    },
+    {
+      "player_id": "wolves-02",
+      "name": "陳柏翰",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/wolves-02.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 7,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "wolves",
+      "division": "A"
+    },
+    {
+      "player_id": "bears-02",
+      "name": "陳奕凱",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/bears-02.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 6,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "bears",
+      "division": "B"
+    },
+    {
+      "player_id": "falcons-03",
+      "name": "郭亦辰",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/falcons-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 6,
+        "SACK": 4,
+        "INT": 0
+      },
+      "team_id": "falcons",
+      "division": "A"
+    },
+    {
+      "player_id": "fire-03",
+      "name": "邱冠霖",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/fire-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 6,
+        "SACK": 0,
+        "INT": 3
+      },
+      "team_id": "fire",
+      "division": "B"
+    },
+    {
+      "player_id": "fire-02",
+      "name": "許博鈞",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/fire-02.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 2,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "fire",
+      "division": "B"
+    },
+    {
+      "player_id": "vortex-03",
+      "name": "洪聖傑",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/vortex-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 2,
+        "SACK": 4,
+        "INT": 0
+      },
+      "team_id": "vortex",
+      "division": "B"
+    },
+    {
+      "player_id": "wolves-03",
+      "name": "許睿恩",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/wolves-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 2,
+        "SACK": 3,
+        "INT": 2
+      },
+      "team_id": "wolves",
+      "division": "A"
+    },
+    {
+      "player_id": "falcons-01",
+      "name": "周子翔",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/falcons-01.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 1,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "falcons",
+      "division": "A"
+    },
+    {
+      "player_id": "titans-03",
+      "name": "高士傑",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/titans-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 1,
+        "SACK": 0,
+        "INT": 3
+      },
+      "team_id": "titans",
+      "division": "A"
+    },
+    {
+      "player_id": "sharks-03",
+      "name": "蘇冠廷",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/sharks-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 0,
+        "SACK": 2,
+        "INT": 4
+      },
+      "team_id": "sharks",
+      "division": "B"
+    },
+    {
+      "player_id": "titans-02",
+      "name": "謝庭安",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/titans-02.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 0,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "titans",
+      "division": "A"
+    },
+    {
+      "player_id": "vortex-01",
+      "name": "楊智淵",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/vortex-01.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 0,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "vortex",
+      "division": "B"
+    }
+  ],
+  "SACK": [
+    {
+      "player_id": "falcons-03",
+      "name": "郭亦辰",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/falcons-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 6,
+        "SACK": 4,
+        "INT": 0
+      },
+      "team_id": "falcons",
+      "division": "A"
+    },
+    {
+      "player_id": "vortex-03",
+      "name": "洪聖傑",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/vortex-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 2,
+        "SACK": 4,
+        "INT": 0
+      },
+      "team_id": "vortex",
+      "division": "B"
+    },
+    {
+      "player_id": "bears-03",
+      "name": "賴品睿",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/bears-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 7,
+        "SACK": 3,
+        "INT": 2
+      },
+      "team_id": "bears",
+      "division": "B"
+    },
+    {
+      "player_id": "wolves-03",
+      "name": "許睿恩",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/wolves-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 2,
+        "SACK": 3,
+        "INT": 2
+      },
+      "team_id": "wolves",
+      "division": "A"
+    },
+    {
+      "player_id": "sharks-03",
+      "name": "蘇冠廷",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/sharks-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 0,
+        "SACK": 2,
+        "INT": 4
+      },
+      "team_id": "sharks",
+      "division": "B"
+    },
+    {
+      "player_id": "storm-03",
+      "name": "羅宇凡",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/storm-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 8,
+        "SACK": 1,
+        "INT": 1
+      },
+      "team_id": "storm",
+      "division": "A"
+    },
+    {
+      "player_id": "bears-01",
+      "name": "劉奕廷",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/bears-01.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 20,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "bears",
+      "division": "B"
+    },
+    {
+      "player_id": "bears-02",
+      "name": "陳奕凱",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/bears-02.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 6,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "bears",
+      "division": "B"
+    },
+    {
+      "player_id": "falcons-01",
+      "name": "周子翔",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/falcons-01.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 1,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "falcons",
+      "division": "A"
+    },
+    {
+      "player_id": "falcons-02",
+      "name": "吳承恩",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/falcons-02.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 20,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "falcons",
+      "division": "A"
+    },
+    {
+      "player_id": "fire-01",
+      "name": "李昱翔",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/fire-01.png",
+      "stats": {
+        "TD": 2,
+        "PTS": 13,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "fire",
+      "division": "B"
+    },
+    {
+      "player_id": "fire-02",
+      "name": "許博鈞",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/fire-02.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 2,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "fire",
+      "division": "B"
+    },
+    {
+      "player_id": "fire-03",
+      "name": "邱冠霖",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/fire-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 6,
+        "SACK": 0,
+        "INT": 3
+      },
+      "team_id": "fire",
+      "division": "B"
+    },
+    {
+      "player_id": "sharks-01",
+      "name": "黃柏勳",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/sharks-01.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 7,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "sharks",
+      "division": "B"
+    },
+    {
+      "player_id": "sharks-02",
+      "name": "林禹嘉",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/sharks-02.png",
+      "stats": {
+        "TD": 4,
+        "PTS": 26,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "sharks",
+      "division": "B"
+    },
+    {
+      "player_id": "storm-01",
+      "name": "王信宏",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/storm-01.png",
+      "stats": {
+        "TD": 4,
+        "PTS": 24,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "storm",
+      "division": "A"
+    },
+    {
+      "player_id": "storm-02",
+      "name": "蔡宗翰",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/storm-02.png",
+      "stats": {
+        "TD": 2,
+        "PTS": 13,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "storm",
+      "division": "A"
+    },
+    {
+      "player_id": "titans-01",
+      "name": "張祐維",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/titans-01.png",
+      "stats": {
+        "TD": 2,
+        "PTS": 14,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "titans",
+      "division": "A"
+    },
+    {
+      "player_id": "titans-02",
+      "name": "謝庭安",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/titans-02.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 0,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "titans",
+      "division": "A"
+    },
+    {
+      "player_id": "titans-03",
+      "name": "高士傑",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/titans-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 1,
+        "SACK": 0,
+        "INT": 3
+      },
+      "team_id": "titans",
+      "division": "A"
+    },
+    {
+      "player_id": "vortex-01",
+      "name": "楊智淵",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/vortex-01.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 0,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "vortex",
+      "division": "B"
+    },
+    {
+      "player_id": "vortex-02",
+      "name": "鄭家豪",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/vortex-02.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 19,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "vortex",
+      "division": "B"
+    },
+    {
+      "player_id": "wolves-01",
+      "name": "林冠宇",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/wolves-01.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 18,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "wolves",
+      "division": "A"
+    },
+    {
+      "player_id": "wolves-02",
+      "name": "陳柏翰",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/wolves-02.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 7,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "wolves",
+      "division": "A"
+    }
+  ],
+  "INT": [
+    {
+      "player_id": "sharks-03",
+      "name": "蘇冠廷",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/sharks-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 0,
+        "SACK": 2,
+        "INT": 4
+      },
+      "team_id": "sharks",
+      "division": "B"
+    },
+    {
+      "player_id": "fire-03",
+      "name": "邱冠霖",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/fire-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 6,
+        "SACK": 0,
+        "INT": 3
+      },
+      "team_id": "fire",
+      "division": "B"
+    },
+    {
+      "player_id": "titans-03",
+      "name": "高士傑",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/titans-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 1,
+        "SACK": 0,
+        "INT": 3
+      },
+      "team_id": "titans",
+      "division": "A"
+    },
+    {
+      "player_id": "bears-03",
+      "name": "賴品睿",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/bears-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 7,
+        "SACK": 3,
+        "INT": 2
+      },
+      "team_id": "bears",
+      "division": "B"
+    },
+    {
+      "player_id": "wolves-03",
+      "name": "許睿恩",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/wolves-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 2,
+        "SACK": 3,
+        "INT": 2
+      },
+      "team_id": "wolves",
+      "division": "A"
+    },
+    {
+      "player_id": "bears-01",
+      "name": "劉奕廷",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/bears-01.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 20,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "bears",
+      "division": "B"
+    },
+    {
+      "player_id": "bears-02",
+      "name": "陳奕凱",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/bears-02.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 6,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "bears",
+      "division": "B"
+    },
+    {
+      "player_id": "falcons-01",
+      "name": "周子翔",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/falcons-01.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 1,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "falcons",
+      "division": "A"
+    },
+    {
+      "player_id": "falcons-02",
+      "name": "吳承恩",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/falcons-02.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 20,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "falcons",
+      "division": "A"
+    },
+    {
+      "player_id": "fire-01",
+      "name": "李昱翔",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/fire-01.png",
+      "stats": {
+        "TD": 2,
+        "PTS": 13,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "fire",
+      "division": "B"
+    },
+    {
+      "player_id": "fire-02",
+      "name": "許博鈞",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/fire-02.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 2,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "fire",
+      "division": "B"
+    },
+    {
+      "player_id": "storm-01",
+      "name": "王信宏",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/storm-01.png",
+      "stats": {
+        "TD": 4,
+        "PTS": 24,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "storm",
+      "division": "A"
+    },
+    {
+      "player_id": "storm-02",
+      "name": "蔡宗翰",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/storm-02.png",
+      "stats": {
+        "TD": 2,
+        "PTS": 13,
+        "SACK": 0,
+        "INT": 1
+      },
+      "team_id": "storm",
+      "division": "A"
+    },
+    {
+      "player_id": "storm-03",
+      "name": "羅宇凡",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/storm-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 8,
+        "SACK": 1,
+        "INT": 1
+      },
+      "team_id": "storm",
+      "division": "A"
+    },
+    {
+      "player_id": "falcons-03",
+      "name": "郭亦辰",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/falcons-03.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 6,
+        "SACK": 4,
+        "INT": 0
+      },
+      "team_id": "falcons",
+      "division": "A"
+    },
+    {
+      "player_id": "sharks-01",
+      "name": "黃柏勳",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/sharks-01.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 7,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "sharks",
+      "division": "B"
+    },
+    {
+      "player_id": "sharks-02",
+      "name": "林禹嘉",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/sharks-02.png",
+      "stats": {
+        "TD": 4,
+        "PTS": 26,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "sharks",
+      "division": "B"
+    },
+    {
+      "player_id": "titans-01",
+      "name": "張祐維",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/titans-01.png",
+      "stats": {
+        "TD": 2,
+        "PTS": 14,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "titans",
+      "division": "A"
+    },
+    {
+      "player_id": "titans-02",
+      "name": "謝庭安",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/titans-02.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 0,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "titans",
+      "division": "A"
+    },
+    {
+      "player_id": "vortex-01",
+      "name": "楊智淵",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/vortex-01.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 0,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "vortex",
+      "division": "B"
+    },
+    {
+      "player_id": "vortex-02",
+      "name": "鄭家豪",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/vortex-02.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 19,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "vortex",
+      "division": "B"
+    },
+    {
+      "player_id": "vortex-03",
+      "name": "洪聖傑",
+      "number": 24,
+      "position": "DB",
+      "photo_path": "./images/players/vortex-03.png",
+      "stats": {
+        "TD": 0,
+        "PTS": 2,
+        "SACK": 4,
+        "INT": 0
+      },
+      "team_id": "vortex",
+      "division": "B"
+    },
+    {
+      "player_id": "wolves-01",
+      "name": "林冠宇",
+      "number": 7,
+      "position": "QB",
+      "photo_path": "./images/players/wolves-01.png",
+      "stats": {
+        "TD": 3,
+        "PTS": 18,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "wolves",
+      "division": "A"
+    },
+    {
+      "player_id": "wolves-02",
+      "name": "陳柏翰",
+      "number": 11,
+      "position": "WR",
+      "photo_path": "./images/players/wolves-02.png",
+      "stats": {
+        "TD": 1,
+        "PTS": 7,
+        "SACK": 0,
+        "INT": 0
+      },
+      "team_id": "wolves",
+      "division": "A"
+    }
+  ]
+}

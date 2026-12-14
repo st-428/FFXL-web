@@ -1,0 +1,586 @@
+[
+  {
+    "id": "wolves",
+    "name": "臺北戰狼",
+    "english": "Taipei Wolves",
+    "initials": "TW",
+    "division": "A",
+    "logo_path": "./images/teams/wolves.png",
+    "roster": [
+      {
+        "player_id": "wolves-01",
+        "name": "林冠宇",
+        "number": 7,
+        "position": "QB",
+        "photo_path": "./images/players/wolves-01.png",
+        "stats": {
+          "TD": 3,
+          "PTS": 18,
+          "SACK": 0,
+          "INT": 0
+        }
+      },
+      {
+        "player_id": "wolves-02",
+        "name": "陳柏翰",
+        "number": 11,
+        "position": "WR",
+        "photo_path": "./images/players/wolves-02.png",
+        "stats": {
+          "TD": 1,
+          "PTS": 7,
+          "SACK": 0,
+          "INT": 0
+        }
+      },
+      {
+        "player_id": "wolves-03",
+        "name": "許睿恩",
+        "number": 24,
+        "position": "DB",
+        "photo_path": "./images/players/wolves-03.png",
+        "stats": {
+          "TD": 0,
+          "PTS": 2,
+          "SACK": 3,
+          "INT": 2
+        }
+      }
+    ],
+    "history": [
+      {
+        "season": "2026 春季聯賽",
+        "gp": 8,
+        "w": 3,
+        "l": 5,
+        "t": 0,
+        "pf": 148,
+        "pa": 160,
+        "diff": -12,
+        "finish": "例行賽"
+      },
+      {
+        "season": "2025 春季聯賽",
+        "gp": 8,
+        "w": 2,
+        "l": 6,
+        "t": 0,
+        "pf": 132,
+        "pa": 170,
+        "diff": -38,
+        "finish": "例行賽"
+      }
+    ]
+  },
+  {
+    "id": "falcons",
+    "name": "新北獵鷹",
+    "english": "New Taipei Falcons",
+    "initials": "NF",
+    "division": "A",
+    "logo_path": "./images/teams/falcons.png",
+    "roster": [
+      {
+        "player_id": "falcons-01",
+        "name": "周子翔",
+        "number": 7,
+        "position": "QB",
+        "photo_path": "./images/players/falcons-01.png",
+        "stats": {
+          "TD": 0,
+          "PTS": 1,
+          "SACK": 0,
+          "INT": 1
+        }
+      },
+      {
+        "player_id": "falcons-02",
+        "name": "吳承恩",
+        "number": 11,
+        "position": "WR",
+        "photo_path": "./images/players/falcons-02.png",
+        "stats": {
+          "TD": 3,
+          "PTS": 20,
+          "SACK": 0,
+          "INT": 1
+        }
+      },
+      {
+        "player_id": "falcons-03",
+        "name": "郭亦辰",
+        "number": 24,
+        "position": "DB",
+        "photo_path": "./images/players/falcons-03.png",
+        "stats": {
+          "TD": 1,
+          "PTS": 6,
+          "SACK": 4,
+          "INT": 0
+        }
+      }
+    ],
+    "history": [
+      {
+        "season": "2026 春季聯賽",
+        "gp": 8,
+        "w": 6,
+        "l": 2,
+        "t": 0,
+        "pf": 196,
+        "pa": 130,
+        "diff": 66,
+        "finish": "季後賽"
+      },
+      {
+        "season": "2025 春季聯賽",
+        "gp": 8,
+        "w": 5,
+        "l": 3,
+        "t": 0,
+        "pf": 180,
+        "pa": 140,
+        "diff": 40,
+        "finish": "季後賽"
+      }
+    ]
+  },
+  {
+    "id": "titans",
+    "name": "桃園泰坦",
+    "english": "Taoyuan Titans",
+    "initials": "TT",
+    "division": "A",
+    "logo_path": "./images/teams/titans.png",
+    "roster": [
+      {
+        "player_id": "titans-01",
+        "name": "張祐維",
+        "number": 7,
+        "position": "QB",
+        "photo_path": "./images/players/titans-01.png",
+        "stats": {
+          "TD": 2,
+          "PTS": 14,
+          "SACK": 0,
+          "INT": 0
+        }
+      },
+      {
+        "player_id": "titans-02",
+        "name": "謝庭安",
+        "number": 11,
+        "position": "WR",
+        "photo_path": "./images/players/titans-02.png",
+        "stats": {
+          "TD": 0,
+          "PTS": 0,
+          "SACK": 0,
+          "INT": 0
+        }
+      },
+      {
+        "player_id": "titans-03",
+        "name": "高士傑",
+        "number": 24,
+        "position": "DB",
+        "photo_path": "./images/players/titans-03.png",
+        "stats": {
+          "TD": 0,
+          "PTS": 1,
+          "SACK": 0,
+          "INT": 3
+        }
+      }
+    ],
+    "history": [
+      {
+        "season": "2026 春季聯賽",
+        "gp": 8,
+        "w": 2,
+        "l": 6,
+        "t": 0,
+        "pf": 132,
+        "pa": 170,
+        "diff": -38,
+        "finish": "例行賽"
+      },
+      {
+        "season": "2025 春季聯賽",
+        "gp": 8,
+        "w": 1,
+        "l": 7,
+        "t": 0,
+        "pf": 116,
+        "pa": 180,
+        "diff": -64,
+        "finish": "例行賽"
+      }
+    ]
+  },
+  {
+    "id": "storm",
+    "name": "新竹雷霆",
+    "english": "Hsinchu Storm",
+    "initials": "HS",
+    "division": "A",
+    "logo_path": "./images/teams/storm.png",
+    "roster": [
+      {
+        "player_id": "storm-01",
+        "name": "王信宏",
+        "number": 7,
+        "position": "QB",
+        "photo_path": "./images/players/storm-01.png",
+        "stats": {
+          "TD": 4,
+          "PTS": 24,
+          "SACK": 0,
+          "INT": 1
+        }
+      },
+      {
+        "player_id": "storm-02",
+        "name": "蔡宗翰",
+        "number": 11,
+        "position": "WR",
+        "photo_path": "./images/players/storm-02.png",
+        "stats": {
+          "TD": 2,
+          "PTS": 13,
+          "SACK": 0,
+          "INT": 1
+        }
+      },
+      {
+        "player_id": "storm-03",
+        "name": "羅宇凡",
+        "number": 24,
+        "position": "DB",
+        "photo_path": "./images/players/storm-03.png",
+        "stats": {
+          "TD": 1,
+          "PTS": 8,
+          "SACK": 1,
+          "INT": 1
+        }
+      }
+    ],
+    "history": [
+      {
+        "season": "2026 春季聯賽",
+        "gp": 8,
+        "w": 5,
+        "l": 3,
+        "t": 0,
+        "pf": 180,
+        "pa": 140,
+        "diff": 40,
+        "finish": "季後賽"
+      },
+      {
+        "season": "2025 春季聯賽",
+        "gp": 8,
+        "w": 4,
+        "l": 4,
+        "t": 0,
+        "pf": 164,
+        "pa": 150,
+        "diff": 14,
+        "finish": "例行賽"
+      }
+    ]
+  },
+  {
+    "id": "sharks",
+    "name": "高雄狂鯊",
+    "english": "Kaohsiung Sharks",
+    "initials": "KS",
+    "division": "B",
+    "logo_path": "./images/teams/sharks.png",
+    "roster": [
+      {
+        "player_id": "sharks-01",
+        "name": "黃柏勳",
+        "number": 7,
+        "position": "QB",
+        "photo_path": "./images/players/sharks-01.png",
+        "stats": {
+          "TD": 1,
+          "PTS": 7,
+          "SACK": 0,
+          "INT": 0
+        }
+      },
+      {
+        "player_id": "sharks-02",
+        "name": "林禹嘉",
+        "number": 11,
+        "position": "WR",
+        "photo_path": "./images/players/sharks-02.png",
+        "stats": {
+          "TD": 4,
+          "PTS": 26,
+          "SACK": 0,
+          "INT": 0
+        }
+      },
+      {
+        "player_id": "sharks-03",
+        "name": "蘇冠廷",
+        "number": 24,
+        "position": "DB",
+        "photo_path": "./images/players/sharks-03.png",
+        "stats": {
+          "TD": 0,
+          "PTS": 0,
+          "SACK": 2,
+          "INT": 4
+        }
+      }
+    ],
+    "history": [
+      {
+        "season": "2026 春季聯賽",
+        "gp": 8,
+        "w": 1,
+        "l": 7,
+        "t": 0,
+        "pf": 116,
+        "pa": 180,
+        "diff": -64,
+        "finish": "例行賽"
+      },
+      {
+        "season": "2025 春季聯賽",
+        "gp": 8,
+        "w": 0,
+        "l": 8,
+        "t": 0,
+        "pf": 100,
+        "pa": 190,
+        "diff": -90,
+        "finish": "例行賽"
+      }
+    ]
+  },
+  {
+    "id": "bears",
+    "name": "臺中黑熊",
+    "english": "Taichung Bears",
+    "initials": "TB",
+    "division": "B",
+    "logo_path": "./images/teams/bears.png",
+    "roster": [
+      {
+        "player_id": "bears-01",
+        "name": "劉奕廷",
+        "number": 7,
+        "position": "QB",
+        "photo_path": "./images/players/bears-01.png",
+        "stats": {
+          "TD": 3,
+          "PTS": 20,
+          "SACK": 0,
+          "INT": 1
+        }
+      },
+      {
+        "player_id": "bears-02",
+        "name": "陳奕凱",
+        "number": 11,
+        "position": "WR",
+        "photo_path": "./images/players/bears-02.png",
+        "stats": {
+          "TD": 1,
+          "PTS": 6,
+          "SACK": 0,
+          "INT": 1
+        }
+      },
+      {
+        "player_id": "bears-03",
+        "name": "賴品睿",
+        "number": 24,
+        "position": "DB",
+        "photo_path": "./images/players/bears-03.png",
+        "stats": {
+          "TD": 1,
+          "PTS": 7,
+          "SACK": 3,
+          "INT": 2
+        }
+      }
+    ],
+    "history": [
+      {
+        "season": "2026 春季聯賽",
+        "gp": 8,
+        "w": 4,
+        "l": 4,
+        "t": 0,
+        "pf": 164,
+        "pa": 150,
+        "diff": 14,
+        "finish": "例行賽"
+      },
+      {
+        "season": "2025 春季聯賽",
+        "gp": 8,
+        "w": 3,
+        "l": 5,
+        "t": 0,
+        "pf": 148,
+        "pa": 160,
+        "diff": -12,
+        "finish": "例行賽"
+      }
+    ]
+  },
+  {
+    "id": "vortex",
+    "name": "臺南旋風",
+    "english": "Tainan Vortex",
+    "initials": "TV",
+    "division": "B",
+    "logo_path": "./images/teams/vortex.png",
+    "roster": [
+      {
+        "player_id": "vortex-01",
+        "name": "楊智淵",
+        "number": 7,
+        "position": "QB",
+        "photo_path": "./images/players/vortex-01.png",
+        "stats": {
+          "TD": 0,
+          "PTS": 0,
+          "SACK": 0,
+          "INT": 0
+        }
+      },
+      {
+        "player_id": "vortex-02",
+        "name": "鄭家豪",
+        "number": 11,
+        "position": "WR",
+        "photo_path": "./images/players/vortex-02.png",
+        "stats": {
+          "TD": 3,
+          "PTS": 19,
+          "SACK": 0,
+          "INT": 0
+        }
+      },
+      {
+        "player_id": "vortex-03",
+        "name": "洪聖傑",
+        "number": 24,
+        "position": "DB",
+        "photo_path": "./images/players/vortex-03.png",
+        "stats": {
+          "TD": 0,
+          "PTS": 2,
+          "SACK": 4,
+          "INT": 0
+        }
+      }
+    ],
+    "history": [
+      {
+        "season": "2026 春季聯賽",
+        "gp": 8,
+        "w": 0,
+        "l": 8,
+        "t": 0,
+        "pf": 100,
+        "pa": 190,
+        "diff": -90,
+        "finish": "例行賽"
+      },
+      {
+        "season": "2025 春季聯賽",
+        "gp": 8,
+        "w": 6,
+        "l": 2,
+        "t": 0,
+        "pf": 196,
+        "pa": 130,
+        "diff": 66,
+        "finish": "季後賽"
+      }
+    ]
+  },
+  {
+    "id": "fire",
+    "name": "屏東烈焰",
+    "english": "Pingtung Fire",
+    "initials": "PF",
+    "division": "B",
+    "logo_path": "./images/teams/fire.png",
+    "roster": [
+      {
+        "player_id": "fire-01",
+        "name": "李昱翔",
+        "number": 7,
+        "position": "QB",
+        "photo_path": "./images/players/fire-01.png",
+        "stats": {
+          "TD": 2,
+          "PTS": 13,
+          "SACK": 0,
+          "INT": 1
+        }
+      },
+      {
+        "player_id": "fire-02",
+        "name": "許博鈞",
+        "number": 11,
+        "position": "WR",
+        "photo_path": "./images/players/fire-02.png",
+        "stats": {
+          "TD": 0,
+          "PTS": 2,
+          "SACK": 0,
+          "INT": 1
+        }
+      },
+      {
+        "player_id": "fire-03",
+        "name": "邱冠霖",
+        "number": 24,
+        "position": "DB",
+        "photo_path": "./images/players/fire-03.png",
+        "stats": {
+          "TD": 1,
+          "PTS": 6,
+          "SACK": 0,
+          "INT": 3
+        }
+      }
+    ],
+    "history": [
+      {
+        "season": "2026 春季聯賽",
+        "gp": 8,
+        "w": 3,
+        "l": 5,
+        "t": 0,
+        "pf": 148,
+        "pa": 160,
+        "diff": -12,
+        "finish": "例行賽"
+      },
+      {
+        "season": "2025 春季聯賽",
+        "gp": 8,
+        "w": 2,
+        "l": 6,
+        "t": 0,
+        "pf": 132,
+        "pa": 170,
+        "diff": -38,
+        "finish": "例行賽"
+      }
+    ]
+  }
+]
